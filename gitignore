@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# MODELLER outputs
+*.V9999*
+*.D0000*
+*.ini
+*.rsr
+*.sch
+*.txt
+*.stats
+*.profile
+
+# Results
+models/
+loops/
+best_model.pdb
